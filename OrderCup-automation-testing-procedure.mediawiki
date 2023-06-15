@@ -1,0 +1,27 @@
+Welcome to the oc_automation wiki!Step 1. Tester will write the automated test code for a test case using                                                               Selenium, Java and TestNG framework.
+For eg. – Store Creation, Store Deletion etc.
+Who can run it - The tester can run this test on his laptop. It generates the failure report only if the test fails, on the console.
+How to run - Right-click on the program -> Select Run as -> Click on TestNG Test  OR Alt+Shift+X, N
+
+Step 2. Now with the use of the advanced TestNG feature, multiple test cases of the same category can be clubbed together to form a .XML file. This file is called Test Suit. 
+Below screenshot show a Test Suit with the name ‘Store’ which contains three test cases namely – Store Creation, Store Deletion and Store DuplicateCreation.
+
+
+Who can run - The tester can run this test suit in one click and all the test cases will run on his laptop. It generates the failure report only if any of the tests fail, on the console The failure report will be shared with the developers for the debugging process.
+How to run - Right-click on the program -> Select Run as -> Click on TestNG Suite  OR Alt+Shift+X, G
+
+Step 3. -  Now using Maven (a build and project management tool), multiple Test Suits can be grouped in a single pom.xml file
+The below screenshot shows a pom.xml file containing three Test Suits, namely – Order.xml, Store.xml and DHLExpressWorldwide.xml.
+
+
+
+Who can run it - The tester can run this test on his laptop. It generates the failure report only if the test fails, on the console.
+How to run - Right-click on the program -> Select Run as -> Click on Maven test  OR  through command prompt, go to the project folder and run the command ‘mvn test’.
+
+The above 3 steps are the main work for the automation process- write a test code for a specific test condition, add relevant test cases in a test suit and to group test suits to form a pom.xml file.
+
+These tests can be run on a particular regular interval say – weekly, fortnightly or monthly. 
+Or as per need such as before or after deployment of new features or after bug fixing etc.
+
+Step 4. – Pushing the pom.xml files on GitHub by the tester. From GitHub, others can pull the code and run the tests on their machine.
+
